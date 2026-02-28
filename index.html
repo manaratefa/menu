@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منيو المخبوزات المميزة</title>
+    <meta name="description" content="اكتشف أشهى المخبوزات والحلويات الطازجة لدينا.">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <!-- شريط التنقل (Navbar) -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-emoji">🌾</span> مخبوزات اللافندر
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero">الرئيسية</a></li>
+                <li><a href="#menu-section">المنيو</a></li>
+                <li><a href="#footer">اتصل بنا</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- واجهة الموقع (Hero Section) -->
+    <header class="hero" id="hero">
+        <div class="hero-content">
+            <h1>مخبوزات اللافندر</h1>
+            <p>طعم السعادة في كل قضمة 🥐</p>
+            <button id="view-menu-btn" class="cta-button">تصفح المنيو</button>
+        </div>
+    </header>
+
+    <!-- قسم المنيو (Menu Section) -->
+    <main class="menu-container" id="menu-section">
+        <h2 class="section-title">أصنافنا المتميزة</h2>
+        <div class="menu-filters">
+            <button class="filter-btn active" data-filter="all">الكل</button>
+            <button class="filter-btn" data-filter="pastries">معجنات</button>
+            <button class="filter-btn" data-filter="sweets">حلويات</button>
+            <button class="filter-btn" data-filter="breads">خبز طازج</button>
+        </div>
+
+        <div class="menu-items" id="menu-grid">
+            <!-- سيتم إضافة الأصناف هنا عبر الجافاسكريبت -->
+        </div>
+    </main>
+
+    <!-- تذييل الصفحة (Footer) -->
+    <footer id="footer" class="site-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>عن المخبز</h3>
+                <p>نخبز بحب يومياً لنقدم لكم أشهى المخبوزات والحلويات الطازجة المصنوعة من أجود المكونات الطبيعية.</p>
+            </div>
+            <div class="footer-section">
+                <h3>مواعيد العمل</h3>
+                <p>يومياً: 7 صباحاً حتي 11 مساءً</p>
+                <p>الجمعة: 1 ظهراً حتي 12 منتصف الليل</p>
+            </div>
+            <div class="footer-section">
+                <h3>تواصل معنا</h3>
+                <p>📞 الهاتف: 01023654789</p>
+                <p>📍 العنوان: شارع السعادة، المدينة</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 مخبوزات اللافندر. جميع الحقوق محفوظة. <br> by manar atef</p>
+        </div>
+    </footer>
+</body>
+
+</html>
